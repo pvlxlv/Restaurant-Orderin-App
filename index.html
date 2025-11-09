@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Smythe&display=swap" rel="stylesheet">
+    <title>Restaurant Ordering App</title>
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <h2>Jimmy’s Diner</h2>
+            <h1>The best burgers and pizzas in town.</h1>
+        </header>
+        <main>
+            <div id="order-items"></div>
+            <div class="orders hidden" id="checkout"></div>
+        </main>
+    </div>
+    <div class="popup-overlay hidden" id="popup-overlay">
+        <div class="popup">
+            <button class="popup-close" id="popup-close-btn">X</button>
+            <h3>Enter card details</h3>
+            <input class="popup-input" placeholder="Enter your name" name="name" id="user-name">
+            <input class="popup-input" placeholder="Enter card number" name="card" type="number">
+            <input class="popup-input" type="text" name="cvv" inputmode="numeric" pattern="[0-9]{3,4}" maxlength="4" autocomplete="cc-csc" placeholder="Enter CVV">
+            <button class="main-btn" type="submit" id="popup-pay-btn">Pay</button>
+        </div>
+    </div>
+</body>
+<script src="index.js" type="module"></script>
+</html>
